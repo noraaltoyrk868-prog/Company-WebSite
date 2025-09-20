@@ -1,0 +1,85 @@
+  <header>
+  <style>
+    html, body {
+      height: 100vh; /* 视口高度，高度统一 */
+      margin: 0;      /* 去掉默认外边距 */
+    }
+	body {
+      background-image: url('bg.jpg'); /* 背景图片路径 */
+      background-size: cover;    /* 铺满整个屏幕 */
+      background-position: center; /* 居中显示 */
+      background-repeat: no-repeat; /* 不重复平铺 */
+	  color:white; /* 设置整个页面文字为白色 */
+	  text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* 阴影 */ 
+    }
+    .center{
+	  text-align:center; /*让文字居中*/
+	}
+	.text{
+	  font-size:60px
+	}
+	.A{
+	  margin-top:40px;
+	}
+  </style>
+    <h1 class="center text A">超修汇</h1>
+    <nav class="center">
+      <a href="index.html">首页</a> |
+      <a href="about.html">关于我们</a> |
+      <a href="services.html">服务</a> |
+      <a href="contact.html">联系我们</a>
+    </nav>
+  </header>
+  <style>
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .service-item {
+      background: rgba(255,255,255,0.1); /* 半透明背景 */
+      padding: 20px;
+      border-radius: 10px;
+      width: 200px;
+      color: white;
+      text-align: center;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    }
+    .service-item h3 {
+      margin-bottom: 10px;
+    }
+  </style>
+  <div class="services">
+    <div class="service-item">
+      <h3>手机维修</h3>
+      <p>屏幕更换、电池更换、进水维修等。</p>
+    </div>
+    <div class="service-item">
+      <h3>小型电子产品维修</h3>
+      <p>耳机、平板、其他数码产品的维修。</p>
+    </div>
+    <div class="service-item">
+      <h3>硬件升级</h3>
+      <p>为设备提供系统、电池等软硬件升级。</p>
+    </div>
+    <div class="service-item">
+      <h3>上门取送</h3>
+      <p>提供便捷的上门取送服务，节省您的时间。</p>
+    </div>
+  </div>
+  <footer>
+  <style>
+    .fixed-footer {
+      position: fixed;   /* 固定定位 */
+      bottom: 0;         /* 距离屏幕底部 0 */
+      left: 0;           /* 从左边开始 */
+      width: 100%;       /* 占满整个宽度 */
+      text-align: center;         /* 居中显示文字 */
+      padding: 10px 0;            /* 上下内边距 */
+    }
+  </style>
+    <p class="fixed-footer">2025 超修汇公司 版权所有</p>
+  </footer>
